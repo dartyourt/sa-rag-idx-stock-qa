@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "equity": "BBCA",
+    "category": "fundamental",
+    "question": "Bagaimana pertumbuhan pendapatan BBCA pada tahun 2023?",
+    "ground_truth": ""
+  },
+  {
+    "id": 2,
+    "equity": "BBCA",
+    "category": "fundamental",
+    "question": "Berapa nilai aset total BBCA berdasarkan laporan keuangan terbaru?",
+    "ground_truth": ""
+  },
+  {
+    "id": 3,
+    "equity": "BBCA",
+    "category": "market_condition",
+    "question": "Bagaimana kondisi pasar saham BBCA dalam 6 bulan terakhir?",
+    "ground_truth": ""
+  },
+  {
+    "id": 4,
+    "equity": "BBCA",
+    "category": "market_condition",
+    "question": "Apa faktor makro ekonomi yang paling mempengaruhi harga saham BBCA?",
+    "ground_truth": ""
+  },
+  {
+    "id": 5,
+    "equity": "BBCA",
+    "category": "sentiment_dependent",
+    "question": "Bagaimana sentimen investor terhadap BBCA saat ini?",
+    "ground_truth": ""
+  },
+  {
+    "id": 6,
+    "equity": "BBCA",
+    "category": "sentiment_dependent",
+    "question": "Apakah mayoritas investor optimis atau pesimis terhadap prospek BBCA?",
+    "ground_truth": ""
+  },
+  {
+    "id": 7,
+    "equity": "BBRI",
+    "category": "fundamental",
+    "question": "Bagaimana pertumbuhan pendapatan BBRI pada tahun 2023?",
+    "ground_truth": ""
+  },
+  {
+    "id": 8,
+    "equity": "BBRI",
+    "category": "fundamental",
+    "question": "Berapa nilai aset total BBRI berdasarkan laporan keuangan terbaru?",
+    "ground_truth": ""
+  },
+  {
+    "id": 9,
+    "equity": "BBRI",
+    "category": "market_condition",
+    "question": "Bagaimana kondisi pasar saham BBRI dalam 6 bulan terakhir?",
+    "ground_truth": ""
+  },
+  {
+    "id": 10,
+    "equity": "BBRI",
+    "category": "market_condition",
+    "question": "Apa faktor makro ekonomi yang paling mempengaruhi harga saham BBRI?",
+    "ground_truth": ""
+  },
+  {
+    "id": 11,
+    "equity": "BBRI",
+    "category": "sentiment_dependent",
+    "question": "Bagaimana sentimen investor terhadap BBRI saat ini?",
+    "ground_truth": ""
+  },
+  {
+    "id": 12,
+    "equity": "BBRI",
+    "category": "sentiment_dependent",
+    "question": "Apakah mayoritas investor optimis atau pesimis terhadap prospek BBRI?",
+    "ground_truth": ""
+  },
+  {
+    "id": 13,
+    "equity": "TLKM",
+    "category": "fundamental",
+    "question": "Bagaimana pertumbuhan pendapatan TLKM pada tahun 2023?",
+    "ground_truth": ""
+  },
+  {
+    "id": 14,
+    "equity": "TLKM",
+    "category": "fundamental",
+    "question": "Berapa nilai aset total TLKM berdasarkan laporan keuangan terbaru?",
+    "ground_truth": ""
+  },
+  {
+    "id": 15,
+    "equity": "TLKM",
+    "category": "market_condition",
+    "question": "Bagaimana kondisi pasar saham TLKM dalam 6 bulan terakhir?",
+    "ground_truth": ""
+  },
+  {
+    "id": 16,
+    "equity": "TLKM",
+    "category": "market_condition",
+    "question": "Apa faktor makro ekonomi yang paling mempengaruhi harga saham TLKM?",
+    "ground_truth": ""
+  },
+  {
+    "id": 17,
+    "equity": "TLKM",
+    "category": "sentiment_dependent",
+    "question": "Bagaimana sentimen investor terhadap TLKM saat ini?",
+    "ground_truth": ""
+  },
+  {
+    "id": 18,
+    "equity": "TLKM",
+    "category": "sentiment_dependent",
+    "question": "Apakah mayoritas investor optimis atau pesimis terhadap prospek TLKM?",
+    "ground_truth": ""
+  },
+  {
+    "id": 19,
+    "equity": "ASII",
+    "category": "fundamental",
+    "question": "Bagaimana pertumbuhan pendapatan ASII pada tahun 2023?",
+    "ground_truth": ""
+  },
+  {
+    "id": 20,
+    "equity": "ASII",
+    "category": "fundamental",
+    "question": "Berapa nilai aset total ASII berdasarkan laporan keuangan terbaru?",
+    "ground_truth": ""
+  },
+  {
+    "id": 21,
+    "equity": "ASII",
+    "category": "market_condition",
+    "question": "Bagaimana kondisi pasar saham ASII dalam 6 bulan terakhir?",
+    "ground_truth": ""
+  },
+  {
+    "id": 22,
+    "equity": "ASII",
+    "category": "market_condition",
+    "question": "Apa faktor makro ekonomi yang paling mempengaruhi harga saham ASII?",
+    "ground_truth": ""
+  },
+  {
+    "id": 23,
+    "equity": "ASII",
+    "category": "sentiment_dependent",
+    "question": "Bagaimana sentimen investor terhadap ASII saat ini?",
+    "ground_truth": ""
+  },
+  {
+    "id": 24,
+    "equity": "ASII",
+    "category": "sentiment_dependent",
+    "question": "Apakah mayoritas investor optimis atau pesimis terhadap prospek ASII?",
+    "ground_truth": ""
+  },
+  {
+    "id": 25,
+    "equity": "GOTO",
+    "category": "fundamental",
+    "question": "Bagaimana pertumbuhan pendapatan GOTO pada tahun 2023?",
+    "ground_truth": ""
+  },
+  {
+    "id": 26,
+    "equity": "GOTO",
+    "category": "fundamental",
+    "question": "Berapa nilai aset total GOTO berdasarkan laporan keuangan terbaru?",
+    "ground_truth": ""
+  },
+  {
+    "id": 27,
+    "equity": "GOTO",
+    "category": "market_condition",
+    "question": "Bagaimana kondisi pasar saham GOTO dalam 6 bulan terakhir?",
+    "ground_truth": ""
+  },
+  {
+    "id": 28,
+    "equity": "GOTO",
+    "category": "market_condition",
+    "question": "Apa faktor makro ekonomi yang paling mempengaruhi harga saham GOTO?",
+    "ground_truth": ""
+  },
+  {
+    "id": 29,
+    "equity": "GOTO",
+    "category": "sentiment_dependent",
+    "question": "Bagaimana sentimen investor terhadap GOTO saat ini?",
+    "ground_truth": ""
+  },
+  {
+    "id": 30,
+    "equity": "GOTO",
+    "category": "sentiment_dependent",
+    "question": "Apakah mayoritas investor optimis atau pesimis terhadap prospek GOTO?",
+    "ground_truth": ""
+  }
+]
